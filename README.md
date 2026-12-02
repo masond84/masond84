@@ -20,6 +20,8 @@ Alongside client work, I build my own software and make music as [Deft](https://
 | [Nova Desktop Assistant](https://github.com/masond84/Nova-Desktop-Assistant) | Voice-activated Windows assistant that uses OpenAI models to handle commands, remember preferences and automate tasks |
 | [Florida Foreclosure Web Scraper](https://github.com/masond84/Florida-Foreclosure-Web-Scraper) | Python automation that runs daily to scrape and sort foreclosure auction data across Florida counties |
 
+Open to Open-Source collaborations
+
 ## Projects
 - **Trailblaze:** a software product I'm currently building.
 - **Deft Point Consulting:** my independent practice for custom app development, customer discovery and implementation for startups and businesses. [deftpointconsulting.com](https://deftpointconsulting.com)
