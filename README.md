@@ -26,5 +26,12 @@ Open to Open-Source collaborations
 - **Trailblaze:** a software product I'm currently building.
 - **Deft Point Consulting:** my independent practice for custom app development, customer discovery and implementation for startups and businesses. [deftpointconsulting.com](https://deftpointconsulting.com)
 
+## Background
+B.S. in Computer Science from [The University of Tampa](https://www.ut.edu/). Roles across
+investment banking, internal corporate development, startup development and enterprise
+technology. Started out as Tutor teaching K-12 students to code
+through Minecraft and Roblox mods; where my passion for helping others learn and
+achieve began.
+
 ## Connect
 [Website](https://devin-mason.com) · [LinkedIn](https://www.linkedin.com/in/devin-r-mason/) · [Deft Point Consulting](https://deftpointconsulting.com)
